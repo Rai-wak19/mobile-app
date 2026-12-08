@@ -1,0 +1,50 @@
+[2026-07-19 05:03:08,136] [INFO] [scraper_engine:main.py:292]: Command 'scrape' initiated. Running scraper pipeline...
+[2026-07-19 05:03:08,227] [INFO] [scraper_engine:scraper.py:59]: Connecting to Telegram...
+[2026-07-19 05:03:11,321] [INFO] [scraper_engine:scraper.py:63]: Session not authorized. Starting login flow...
+[2026-07-19 05:03:11,773] [CRITICAL] [scraper_engine:main.py:25]: Failed to start scraper connection: The phone number is invalid (caused by SendCodeRequest)
+Traceback (most recent call last):
+  File "C:\Users\hp\Documents\train_ai\main.py", line 23, in run_scrape
+    await scraper.start()
+  File "C:\Users\hp\Documents\train_ai\scrapers\telegram\scraper.py", line 67, in start
+    await self.client.start(phone=phone)
+  File "C:\Users\hp\Documents\train_ai\.venv\Lib\site-packages\telethon\client\auth.py", line 186, in _start
+    await self.send_code_request(phone, force_sms=force_sms)
+  File "C:\Users\hp\Documents\train_ai\.venv\Lib\site-packages\telethon\client\auth.py", line 446, in send_code_request
+    result = await self(functions.auth.SendCodeRequest(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        phone, self.api_id, self.api_hash, types.CodeSettings()))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\train_ai\.venv\Lib\site-packages\telethon\client\users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\train_ai\.venv\Lib\site-packages\telethon\client\users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.PhoneNumberInvalidError: The phone number is invalid (caused by SendCodeRequest)
+[2026-07-19 05:04:21,312] [INFO] [scraper_engine:main.py:292]: Command 'scrape' initiated. Running scraper pipeline...
+[2026-07-19 05:04:21,362] [INFO] [scraper_engine:scraper.py:59]: Connecting to Telegram...
+[2026-07-19 05:04:22,698] [INFO] [scraper_engine:scraper.py:63]: Session not authorized. Starting login flow...
+[2026-07-19 05:04:44,310] [INFO] [scraper_engine:scraper.py:69]: Successfully authorized.
+[2026-07-19 05:04:44,310] [INFO] [scraper_engine:main.py:39]: ============================================================
+[2026-07-19 05:04:44,311] [INFO] [scraper_engine:main.py:40]: Scraping channel: @jamaadargaggoomedia
+[2026-07-19 05:32:51,655] [INFO] [scraper_engine:main.py:297]: Scrape execution aborted by user.
+[2026-07-19 05:34:18,934] [INFO] [scraper_engine:main.py:292]: Command 'scrape' initiated. Running scraper pipeline...
+[2026-07-19 05:34:18,995] [INFO] [scraper_engine:scraper.py:59]: Connecting to Telegram...
+[2026-07-19 05:34:20,224] [INFO] [scraper_engine:scraper.py:69]: Successfully authorized.
+[2026-07-19 05:34:20,225] [INFO] [scraper_engine:main.py:39]: ============================================================
+[2026-07-19 05:34:20,225] [INFO] [scraper_engine:main.py:40]: Scraping channel: @oduuspoortiif
+[2026-07-19 08:57:14,802] [INFO] [scraper_engine:main.py:89]: Successfully processed 'oduuspoortiif' in 12174.6s.
+[2026-07-19 08:57:14,848] [INFO] [scraper_engine:scraper.py:345]: Disconnected client session.
+[2026-07-19 09:24:00,161] [INFO] [scraper_engine:main.py:126]: Rebuilding exports from SQLite cache...
+[2026-07-19 09:24:00,273] [INFO] [scraper_engine:main.py:146]: Exporting channel 'oduuspoortiif' with 5164 cached messages...
+[2026-07-19 09:24:23,847] [INFO] [scraper_engine:main.py:154]: Exports rebuild complete.
+[2026-07-19 09:25:43,441] [INFO] [scraper_engine:main.py:292]: Command 'scrape' initiated. Running scraper pipeline...
+[2026-07-19 09:25:43,613] [INFO] [scraper_engine:scraper.py:59]: Connecting to Telegram...
+[2026-07-19 09:25:44,466] [INFO] [scraper_engine:scraper.py:69]: Successfully authorized.
+[2026-07-19 09:25:44,468] [INFO] [scraper_engine:main.py:39]: ============================================================
+[2026-07-19 09:25:44,468] [INFO] [scraper_engine:main.py:40]: Scraping channel: @oduuspoortiif
+[2026-07-19 09:26:05,924] [INFO] [scraper_engine:main.py:89]: Successfully processed 'oduuspoortiif' in 21.5s.
+[2026-07-19 09:26:05,941] [INFO] [scraper_engine:scraper.py:345]: Disconnected client session.
+[2026-07-19 09:30:51,586] [INFO] [scraper_engine:main.py:150]: Rebuilding exports from SQLite cache...
+[2026-07-19 09:30:51,731] [INFO] [scraper_engine:main.py:170]: Exporting channel 'oduuspoortiif' with 5174 cached messages...
+[2026-07-19 09:30:54,190] [INFO] [scraper_engine:main.py:178]: Exports rebuild complete.
